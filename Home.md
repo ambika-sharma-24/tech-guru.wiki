@@ -42,7 +42,7 @@ Welcome to the tech-guru wiki!
 </head>
 <body>
     <div class="container">
-        <h1>Welcome to Semiconductor Devices</h1>
+        <h1>Welcome to SUV System Ltd</h1>
         <p>
             Semiconductor devices are electronic components that exploit the electronic properties of semiconductor materials, primarily silicon, to perform various functions in electronic circuits.
         </p>
@@ -50,7 +50,7 @@ Welcome to the tech-guru wiki!
             Common semiconductor devices include diodes, transistors, and integrated circuits. They are used in a wide range of applications, from simple electronic circuits to complex systems like computers and smartphones.
         </p>
         <p>
-            Learn more about semiconductor devices <a href="#">here</a>.
+            Learn more about semiconductor devices at <a href="#">[here](https://www.suvsystem.com/)</a>.
         </p>
     </div>
 </body>
