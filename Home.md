@@ -50,7 +50,7 @@ Welcome to the tech-guru wiki!
             Common semiconductor devices include diodes, transistors, and integrated circuits. They are used in a wide range of applications, from simple electronic circuits to complex systems like computers and smartphones.
         </p>
         <p>
-            Learn more about semiconductor devices at <a href="#">[here](https://www.suvsystem.com/)</a>.
+            Learn more about semiconductor devices at <a href="#">(https://www.suvsystem.com/)</a>.
         </p>
     </div>
 </body>
